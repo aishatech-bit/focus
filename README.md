@@ -10,7 +10,7 @@ A responsive static HTML/CSS/JavaScript survey starter for the Stay Focus resear
 
 ## Formspree configuration
 
-The form is configured with the Formspree endpoint `https://formspree.io/f/mqpbjkzj1`.
+The form is configured with the Formspree endpoint `https://formspree.io/f/mqpbjkzj`.
 
 Test with a non-sensitive sample response before sharing the survey. Check the Formspree dashboard and inbox for delivery; email notifications and submission storage depend on your Formspree plan and account settings. Do not put an email password or private API key in the website.
 
