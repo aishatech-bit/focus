@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stay Focus student research survey about learning, concentration and digital habits among junior secondary school students in Nigeria.">
+  <meta name="theme-color" content="#14283d">
+  <title>Stay Focus | Student Learning & Focus Survey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Stay Focus home">
+      <span class="brand-mark" aria-hidden="true">◎</span>
+      <span>STAY <b>FOCUS</b></span>
+    </a>
+    <span class="top-label">STUDENT RESEARCH · NIGERIA</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> STUDENT VOICES MATTER</p>
+        <h1>Understand how<br><em>students learn.</em></h1>
+        <p class="hero-text">Your experience can help us understand the real challenges junior secondary students face — from staying focused to learning new things.</p>
+        <div class="hero-meta">
+          <span>◷ About 5–7 minutes</span>
+          <span>⌁ Anonymous survey</span>
+          <span>⌖ Nigeria</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card card-main"><span class="art-icon">✦</span><strong>Your ideas<br>can make a<br>difference.</strong><small>LEARN · GROW · FOCUS</small></div>
+        <div class="art-card card-note">01 <span>YOUR VOICE</span></div>
+        <div class="art-dot"></div>
+      </div>
+    </section>
+
+    <section class="survey-shell">
+      <div class="survey-heading">
+        <div>
+          <p class="eyebrow dark">STAY FOCUS RESEARCH / 001</p>
+          <h2>Student Learning & Focus Survey</h2>
+          <p class="muted">For students in JSS 1, JSS 2 and JSS 3.</p>
+        </div>
+        <div class="time-pill">5–7 MIN</div>
+      </div>
+
+      <div class="progress-wrap" aria-live="polite">
+        <div class="progress-top"><span id="progress-label">Getting started</span><span id="progress-count">0% complete</span></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+      </div>
+
+      <div class="intro-note">
+        <span class="note-icon">i</span>
+        <p>There are no right or wrong answers. Please answer honestly. Do not write your name, phone number, exact address or social media username anywhere in this survey.</p>
+      </div>
+
+      <form id="student-survey" action="https://formspree.io/f/mqpbjkzj1" method="POST">
+        <input type="hidden" name="_subject" value="New Stay Focus JSS Student Survey Response">
+        <input type="hidden" name="survey" value="Stay Focus — JSS Student Learning & Focus Survey">
+
+        <section class="form-section">
+          <div class="section-title"><span>01</span><div><h3>About you</h3><p>A little context helps us understand the responses.</p></div></div>
+          <fieldset class="question">
+            <legend>1. Which class are you currently in? <i>*</i></legend>
+            <div class="option-grid three">
+              <label class="choice"><input required type="radio" name="class_level" value="JSS 1"><span>JSS 1</span></label>
+              <label class="choice"><input type="radio" name="class_level" value="JSS 2"><span>JSS 2</span></label>
+              <label class="choice"><input type="radio" name="class_level" value="JSS 3"><span>JSS 3</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>2. What type of school do you attend? <i>*</i></legend>
+            <div class="option-grid two">
+              <label class="choice"><input required type="radio" name="school_type" value="Public"><span>Public school</span></label>
+              <label class="choice"><input type="radio" name="school_type" value="Private"><span>Private school</span></label>
+            </div>
+          </fieldset>
+          <div class="question">
+            <label class="field-label" for="state">3. Which state or territory is your school in? <i>*</i></label>
+            <select id="state" name="school_state" required>
+              <option value="">Choose your state / FCT</option>
+              <option>Abia</option><option>Adamawa</option><option>Akwa Ibom</option><option>Anambra</option><option>Bauchi</option><option>Bayelsa</option><option>Benue</option><option>Borno</option><option>Cross River</option><option>Delta</option><option>Ebonyi</option><option>Edo</option><option>Ekiti</option><option>Enugu</option><option>Gombe</option><option>Imo</option><option>Jigawa</option><option>Kaduna</option><option>Kano</option><option>Katsina</option><option>Kebbi</option><option>Kogi</option><option>Kwara</option><option>Lagos</option><option>Nasarawa</option><option>Niger</option><option>Ogun</option><option>Ondo</option><option>Osun</option><option>Oyo</option><option>Plateau</option><option>Rivers</option><option>Sokoto</option><option>Taraba</option><option>Yobe</option><option>Zamfara</option><option>Federal Capital Territory (FCT)</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span>02</span><div><h3>Digital devices & distractions</h3><p>We want to understand how technology fits into your day.</p></div></div>
+          <fieldset class="question">
+            <legend>4. Do you have access to a smartphone, tablet or computer? <i>*</i></legend>
+            <div class="option-list">
+              <label class="choice"><input required type="radio" name="device_access" value="Yes, my own device"><span>Yes, my own device</span></label>
+              <label class="choice"><input type="radio" name="device_access" value="Yes, I share one"><span>Yes, I share one with someone</span></label>
+              <label class="choice"><input type="radio" name="device_access" value="No"><span>No</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>5. What do you mostly use digital devices for? <small>Select all that apply.</small></legend>
+            <div class="option-grid two">
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Schoolwork and research"><span>Schoolwork and research</span></label>
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Watching videos"><span>Watching videos</span></label>
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Social media"><span>Social media</span></label>
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Playing games"><span>Playing games</span></label>
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Communication"><span>Communication</span></label>
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Learning new skills"><span>Learning new skills</span></label>
+              <label class="choice"><input type="checkbox" name="device_use[]" value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>6. Approximately how much time do you spend on digital devices daily? <i>*</i></legend>
+            <div class="option-list">
+              <label class="choice"><input required type="radio" name="daily_device_time" value="Less than 1 hour"><span>Less than 1 hour</span></label>
+              <label class="choice"><input type="radio" name="daily_device_time" value="1–2 hours"><span>1–2 hours</span></label>
+              <label class="choice"><input type="radio" name="daily_device_time" value="3–4 hours"><span>3–4 hours</span></label>
+              <label class="choice"><input type="radio" name="daily_device_time" value="5–6 hours"><span>5–6 hours</span></label>
+              <label class="choice"><input type="radio" name="daily_device_time" value="More than 6 hours"><span>More than 6 hours</span></label>
+              <label class="choice"><input type="radio" name="daily_device_time" value="I do not know"><span>I don't know</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>7. Do digital devices ever distract you when you want to study? <i>*</i></legend>
+            <div class="option-grid three">
+              <label class="choice"><input required type="radio" name="device_distraction" value="Always"><span>Always</span></label>
+              <label class="choice"><input type="radio" name="device_distraction" value="Often"><span>Often</span></label>
+              <label class="choice"><input type="radio" name="device_distraction" value="Sometimes"><span>Sometimes</span></label>
+              <label class="choice"><input type="radio" name="device_distraction" value="Rarely"><span>Rarely</span></label>
+              <label class="choice"><input type="radio" name="device_distraction" value="Never"><span>Never</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>8. What usually distracts you from studying? <small>Select all that apply.</small></legend>
+            <div class="option-grid two">
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Social media"><span>Social media</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Games"><span>Games</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Videos and entertainment"><span>Videos and entertainment</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Friends"><span>Friends</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Noise around me"><span>Noise around me</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Family responsibilities"><span>Family responsibilities</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Lack of interest"><span>Lack of interest</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="No quiet place to study"><span>No quiet place to study</span></label>
+              <label class="choice"><input type="checkbox" name="study_distractions[]" value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span>03</span><div><h3>Studying & concentration</h3><p>Tell us what studying is really like for you.</p></div></div>
+          <fieldset class="question">
+            <legend>9. How often do you find it difficult to concentrate when studying? <i>*</i></legend>
+            <div class="option-grid three">
+              <label class="choice"><input required type="radio" name="concentration_difficulty" value="Always"><span>Always</span></label>
+              <label class="choice"><input type="radio" name="concentration_difficulty" value="Often"><span>Often</span></label>
+              <label class="choice"><input type="radio" name="concentration_difficulty" value="Sometimes"><span>Sometimes</span></label>
+              <label class="choice"><input type="radio" name="concentration_difficulty" value="Rarely"><span>Rarely</span></label>
+              <label class="choice"><input type="radio" name="concentration_difficulty" value="Never"><span>Never</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>10. How long can you usually study before finding it hard to concentrate? <i>*</i></legend>
+            <div class="option-list">
+              <label class="choice"><input required type="radio" name="focus_duration" value="Less than 15 minutes"><span>Less than 15 minutes</span></label>
+              <label class="choice"><input type="radio" name="focus_duration" value="15–30 minutes"><span>15–30 minutes</span></label>
+              <label class="choice"><input type="radio" name="focus_duration" value="30–45 minutes"><span>30–45 minutes</span></label>
+              <label class="choice"><input type="radio" name="focus_duration" value="45–60 minutes"><span>45–60 minutes</span></label>
+              <label class="choice"><input type="radio" name="focus_duration" value="More than 1 hour"><span>More than 1 hour</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>11. Do you have a personal study timetable? <i>*</i></legend>
+            <div class="option-list">
+              <label class="choice"><input required type="radio" name="study_timetable" value="Yes, and I follow it"><span>Yes, and I follow it</span></label>
+              <label class="choice"><input type="radio" name="study_timetable" value="Yes, but I rarely follow it"><span>Yes, but I rarely follow it</span></label>
+              <label class="choice"><input type="radio" name="study_timetable" value="No, but I would like one"><span>No, but I would like one</span></label>
+              <label class="choice"><input type="radio" name="study_timetable" value="No, I do not think I need one"><span>No, I don't think I need one</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>12. Have you understood something in class but struggled to remember or explain it later? <i>*</i></legend>
+            <div class="option-grid three">
+              <label class="choice"><input required type="radio" name="recall_difficulty" value="Very often"><span>Very often</span></label>
+              <label class="choice"><input type="radio" name="recall_difficulty" value="Often"><span>Often</span></label>
+              <label class="choice"><input type="radio" name="recall_difficulty" value="Sometimes"><span>Sometimes</span></label>
+              <label class="choice"><input type="radio" name="recall_difficulty" value="Rarely"><span>Rarely</span></label>
+              <label class="choice"><input type="radio" name="recall_difficulty" value="Never"><span>Never</span></label>
+            </div>
+          </fieldset>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span>04</span><div><h3>Creativity & learning</h3><p>Every student learns in different ways.</p></div></div>
+          <fieldset class="question">
+            <legend>13. Which activities do you find difficult? <small>Select all that apply.</small></legend>
+            <div class="option-grid two">
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Drawing"><span>Drawing</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Mathematics and calculations"><span>Mathematics and calculations</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Reading and understanding"><span>Reading and understanding</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Writing and expressing ideas"><span>Writing and expressing ideas</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Practical activities"><span>Practical activities</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Remembering what I learn"><span>Remembering what I learn</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="Solving problems"><span>Solving problems</span></label>
+              <label class="choice"><input type="checkbox" name="difficult_activities[]" value="None of these"><span>None of these</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>14. Do you enjoy drawing or other creative activities? <i>*</i></legend>
+            <div class="option-grid two">
+              <label class="choice"><input required type="radio" name="creative_enjoyment" value="Yes, very much"><span>Yes, very much</span></label>
+              <label class="choice"><input type="radio" name="creative_enjoyment" value="Sometimes"><span>Sometimes</span></label>
+              <label class="choice"><input type="radio" name="creative_enjoyment" value="Not really"><span>Not really</span></label>
+              <label class="choice"><input type="radio" name="creative_enjoyment" value="No"><span>No</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>15. If you find drawing difficult, what is the main reason?</legend>
+            <div class="option-list">
+              <label class="choice"><input type="radio" name="drawing_challenge" value="I do not know how to start"><span>I don't know how to start</span></label>
+              <label class="choice"><input type="radio" name="drawing_challenge" value="I do not know the techniques"><span>I don't know the techniques</span></label>
+              <label class="choice"><input type="radio" name="drawing_challenge" value="I do not practise enough"><span>I don't practise enough</span></label>
+              <label class="choice"><input type="radio" name="drawing_challenge" value="It is difficult to express my ideas"><span>It's difficult to express my ideas through drawing</span></label>
+              <label class="choice"><input type="radio" name="drawing_challenge" value="I do not have materials"><span>I don't have the necessary materials</span></label>
+              <label class="choice"><input type="radio" name="drawing_challenge" value="I do not find drawing difficult"><span>I don't find drawing difficult</span></label>
+              <label class="choice"><input type="radio" name="drawing_challenge" value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="question">
+            <legend>16. What helps you understand lessons better? <i>*</i></legend>
+            <div class="option-list">
+              <label class="choice"><input required type="radio" name="learning_preference" value="Teacher explaining verbally"><span>A teacher explaining verbally</span></label>
+              <label class="choice"><input type="radio" name="learning_preference" value="Pictures and illustrations"><span>Pictures and illustrations</span></label>
+              <label class="choice"><input type="radio" name="learning_preference" value="Videos and animations"><span>Videos and animations</span></label>
+              <label class="choice"><input type="radio" name="learning_preference" value="Practical demonstrations"><span>Practical demonstrations</span></label>
+              <label class="choice"><input type="radio" name="learning_preference" value="Group discussions"><span>Group discussions</span></label>
+              <label class="choice"><input type="radio" name="learning_preference" value="Reading and practising alone"><span>Reading and practising alone</span></label>
+            </div>
+          </fieldset>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span>05</span><div><h3>Your challenges & ideas</h3><p>This is where your own words matter most.</p></div></div>
+          <fieldset class="question">
+            <legend>17. What is your biggest challenge as a student right now? <i>*</i></legend>
+            <div class="option-list">
+              <label class="choice"><input required type="radio" name="biggest_challenge" value="Concentrating on studies"><span>Concentrating on my studies</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Understanding lessons"><span>Understanding lessons</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Managing time"><span>Managing my time</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Using my phone responsibly"><span>Using my phone responsibly</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Remembering what I learn"><span>Remembering what I learn</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Lack of learning resources"><span>Lack of learning resources</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Staying motivated"><span>Staying motivated</span></label>
+              <label class="choice"><input type="radio" name="biggest_challenge" value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+          <div class="question">
+            <label class="field-label" for="change">18. If you could change one thing about how you learn or study, what would it be?</label>
+            <textarea id="change" name="one_learning_change" rows="3" maxlength="700" placeholder="Share your thoughts (optional)."></textarea>
+          </div>
+          <div class="question">
+            <label class="field-label" for="support">19. What kind of tool or support do you wish you had to make learning easier?</label>
+            <textarea id="support" name="desired_support" rows="3" maxlength="700" placeholder="Share your thoughts (optional)."></textarea>
+          </div>
+          <div class="question">
+            <label class="field-label" for="advice">20. What should adults, teachers or people creating educational tools understand about students?</label>
+            <textarea id="advice" name="message_to_adults" rows="3" maxlength="700" placeholder="Share anything else (optional)."></textarea>
+          </div>
+        </section>
+
+        <section class="consent-box">
+          <h3>Before you submit</h3>
+          <p>This survey is for research to understand students' learning experiences. Taking part is your choice. You may skip optional questions or stop before submitting. Your answers will be reviewed by the Stay Focus research team and may be used in combined, non-identifying research findings.</p>
+          <p><strong>Please only continue if your parent or guardian has given permission and your school has approved participation.</strong> Do not include personal information in written answers.</p>
+          <label class="consent-choice"><input type="checkbox" id="consent" name="student_assent" value="Student agrees voluntarily and confirms parent/guardian permission and school approval" required><span>I understand the information above, I want to take part, and my parent/guardian permission and school approval have been obtained. <i>*</i></span></label>
+          <p class="privacy-mini">If you do not have the required permission, please do not submit this survey.</p>
+        </section>
+
+        <div class="form-actions">
+          <p id="form-message" role="status" aria-live="polite"></p>
+          <button class="submit-btn" id="submit-btn" type="submit">Submit my answers <span>→</span></button>
+          <p class="secure-note">Your responses are submitted securely through Formspree. Please do not share identifying details.</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="closing">
+      <div class="closing-mark">◎</div>
+      <h2>Thank you for speaking up.</h2>
+      <p>Better learning starts with listening to students.</p>
+      <span>STAY FOCUS · POWERED BY HAYAH LABS</span>
+    </section>
+  </main>
+  <footer><span>© 2026 Stay Focus Research</span><a href="privacy.html">Privacy information</a></footer>
+
+  <div class="success-overlay" id="success-overlay" hidden>
+    <div class="success-card">
+      <div class="success-check">✓</div>
+      <p class="eyebrow dark">RESPONSE RECEIVED</p>
+      <h2>Thank you!</h2>
+      <p>Your survey response has been submitted. Your voice is part of helping us understand students better.</p>
+      <button class="submit-btn" id="close-success">Close</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
